@@ -658,7 +658,7 @@ The following figures show the physical implementation generated during the Open
 
 <p align="center">
 
-<img src="screenshots/final\_klayout\_full.png" width="90%">
+<img src="screenshots/final_klayout_full.png" width="90%">
 
 </p>
 
@@ -678,7 +678,7 @@ The baseline implementation demonstrates successful floorplanning, placement, cl
 
 <p align="center">
 
-<img src="screenshots/final\_klayout\_zoom.png" width="85%">
+<img src="screenshots/final_klayout_zoom.png" width="85%">
 
 </p>
 
@@ -710,7 +710,7 @@ The zoomed view illustrates:
 
 <p align="center">
 
-<img src="screenshots/magic\_layout.png" width="90%">
+<img src="screenshots/magic_layout.png" width="90%">
 
 </p>
 
@@ -738,7 +738,7 @@ Magic was used to inspect the generated layout and verify the physical implement
 
 <p align="center">
 
-<img src="screenshots/optimized\_klayout\_full.png" width="90%">
+<img src="screenshots/optimized_klayout_full.png" width="90%">
 
 </p>
 
