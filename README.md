@@ -222,7 +222,7 @@ The chooser dynamically selects either the local or global prediction based on h
 
 <p align="center">
 
-<img src="docs/openlane\_flow.png" width="60%">
+<img src="docs/openlane_flow.png" width="60%">
 
 </p>
 
