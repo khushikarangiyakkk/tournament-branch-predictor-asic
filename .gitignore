@@ -1,0 +1,23 @@
+# OpenLane run directories
+runs/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Backup files
+*~

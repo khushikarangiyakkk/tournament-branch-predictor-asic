@@ -1,0 +1,195 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO tournament_top
+  CLASS BLOCK ;
+  FOREIGN tournament_top ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 156.350 BY 167.070 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 26.130 10.640 27.730 155.280 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 62.350 10.640 63.950 155.280 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 98.570 10.640 100.170 155.280 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 134.790 10.640 136.390 155.280 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 31.400 150.660 33.000 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 67.440 150.660 69.040 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 103.480 150.660 105.080 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 139.520 150.660 141.120 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 22.830 10.640 24.430 155.280 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 59.050 10.640 60.650 155.280 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 95.270 10.640 96.870 155.280 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 131.490 10.640 133.090 155.280 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 28.100 150.660 29.700 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 64.140 150.660 65.740 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 100.180 150.660 101.780 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.280 136.220 150.660 137.820 ;
+    END
+  END VPWR
+  PIN actual_outcome
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.247500 ;
+    PORT
+      LAYER met2 ;
+        RECT 0.090 0.000 0.370 4.000 ;
+    END
+  END actual_outcome
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met2 ;
+        RECT 138.550 0.000 138.830 4.000 ;
+    END
+  END clk
+  PIN pc[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.495000 ;
+    PORT
+      LAYER met2 ;
+        RECT 122.450 163.070 122.730 167.070 ;
+    END
+  END pc[0]
+  PIN pc[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met3 ;
+        RECT 152.350 129.240 156.350 129.840 ;
+    END
+  END pc[1]
+  PIN pc[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 71.440 4.000 72.040 ;
+    END
+  END pc[2]
+  PIN pc[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met2 ;
+        RECT 67.710 0.000 67.990 4.000 ;
+    END
+  END pc[3]
+  PIN prediction
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 1.336500 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 146.240 4.000 146.840 ;
+    END
+  END prediction
+  PIN rst
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.126000 ;
+    PORT
+      LAYER met2 ;
+        RECT 51.610 163.070 51.890 167.070 ;
+    END
+  END rst
+  PIN update
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 152.350 54.440 156.350 55.040 ;
+    END
+  END update
+  OBS
+      LAYER li1 ;
+        RECT 5.520 10.795 150.420 155.125 ;
+      LAYER met1 ;
+        RECT 0.070 10.640 150.810 155.280 ;
+      LAYER met2 ;
+        RECT 0.100 162.790 51.330 163.070 ;
+        RECT 52.170 162.790 122.170 163.070 ;
+        RECT 123.010 162.790 150.790 163.070 ;
+        RECT 0.100 4.280 150.790 162.790 ;
+        RECT 0.650 4.000 67.430 4.280 ;
+        RECT 68.270 4.000 138.270 4.280 ;
+        RECT 139.110 4.000 150.790 4.280 ;
+      LAYER met3 ;
+        RECT 4.000 147.240 152.350 155.205 ;
+        RECT 4.400 145.840 152.350 147.240 ;
+        RECT 4.000 130.240 152.350 145.840 ;
+        RECT 4.000 128.840 151.950 130.240 ;
+        RECT 4.000 72.440 152.350 128.840 ;
+        RECT 4.400 71.040 152.350 72.440 ;
+        RECT 4.000 55.440 152.350 71.040 ;
+        RECT 4.000 54.040 151.950 55.440 ;
+        RECT 4.000 10.715 152.350 54.040 ;
+      LAYER met4 ;
+        RECT 37.095 11.735 58.650 113.385 ;
+        RECT 61.050 11.735 61.950 113.385 ;
+        RECT 64.350 11.735 94.870 113.385 ;
+        RECT 97.270 11.735 98.170 113.385 ;
+        RECT 100.570 11.735 103.665 113.385 ;
+  END
+END tournament_top
+END LIBRARY
+

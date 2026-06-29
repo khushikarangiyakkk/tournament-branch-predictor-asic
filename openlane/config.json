@@ -1,0 +1,17 @@
+{
+    "DESIGN_NAME": "tournament_top",
+
+    "VERILOG_FILES": [
+        "dir::src/local_predictor.v",
+        "dir::src/global_predictor.v",
+        "dir::src/chooser.v",
+        "dir::src/tournament_top.v"
+    ],
+
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10,
+
+    "FP_CORE_UTIL": 55,
+
+    "PL_TARGET_DENSITY": 0.65
+}
